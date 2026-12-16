@@ -18,3 +18,10 @@ python3 zk_pruner.py circuit.r1cs
 
 ## License & Public Goods Funding
 Released under the **MIT License** as open-source public goods infrastructure for Zero-Knowledge circuit efficiency (Gitcoin Grants / Giveth / Drips).
+
+## Under-Constrained Circuit Determinism Checker (`under_constrained_checker.py`)
+Builds a twin-witness miter check (`C(x, w1, y1) /\ C(x, w2, y2) /\ y1 != y2`) to detect under-constrained ZK gadgets or emit a SHA-256 determinism certificate (`VERIFIED_DETERMINISTIC_UNSAT`), grounded in Lean 4 module `M272` (`10.5281/zenodo.25255111`).
+
+```bash
+python3 under_constrained_checker.py
+```
