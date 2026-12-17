@@ -25,3 +25,7 @@ Builds a twin-witness miter check (`C(x, w1, y1) /\ C(x, w2, y2) /\ y1 != y2`) t
 ```bash
 python3 under_constrained_checker.py
 ```
+
+## Public Goods Funding & Verification
+- **Giveth Verified Page:** https://giveth.io/project/zk-circuit-pruner
+- **Drips Protocol:** Configured via `FUNDING.json`
